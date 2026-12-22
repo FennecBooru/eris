@@ -126,7 +126,7 @@ DATABASE_URL=postgres://postgres:postgres@127.0.0.1:15432/eris \
 ```
 
 The differential harness needs the C++ oracle:
-`docker compose -f deploy/compose.oracle.yml build` (uses `external/iqdb`).
+`docker compose -f deploy/compose.oracle.yml build` (uses `../iqdb`).
 
 ## License
 
