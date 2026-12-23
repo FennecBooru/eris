@@ -6,7 +6,7 @@
   (`docker compose -f deploy/compose.dev.yml up -d`; connection URL
   `postgres://postgres:postgres@127.0.0.1:15432/eris`).
 - `compose.oracle.yml` – builds and runs the legacy C++ IQDB from
-  `external/iqdb` for the differential harness. Point `ORACLE_DATA` at a
+  `../iqdb` for the differential harness. Point `ORACLE_DATA` at a
   directory containing `oracle.db` (always a *copy* – the C++ opens it rw).
 - The service image is built by the repo `Dockerfile` and published as
   `ghcr.io/e621ng/eris` for `linux/amd64` and `linux/arm64` (pushed on

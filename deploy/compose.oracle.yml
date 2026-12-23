@@ -6,7 +6,7 @@ name: eris-oracle
 
 services:
   oracle:
-    build: ../external/iqdb
+    build: ../../iqdb
     command: iqdb http 0.0.0.0 5588 /data/oracle.db
     ports:
       - "127.0.0.1:15588:5588"
